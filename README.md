@@ -3,7 +3,7 @@
 Final project for COP 3835, Designing Web Pages (Florida International University, Fall 2026).
 
 - GitHub Repository URL: (https://github.com/J0650050/J0650050.github.io)
-- Published Website URL: https://username.github.io/
+- Published Website URL: (https://j0650050.github.io/)
 
 ## Overview
 A mobile-first portfolio with Home, About Me, Skills, Projects, and Contact sections.
