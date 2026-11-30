@@ -1,0 +1,281 @@
+/* Question 7: Responsive Forms and CSS Styling */
+/* box-sizing: border-box makes padding and borders count inside an element's width, so nothing overflows. */
+* {
+    box-sizing: border-box;
+}
+
+/* Question 3 and 7: Colors are stored as variables so light and dark mode are easy to change. */
+:root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --header-bg: #0b3d91;
+    --header-text: #ffffff;
+    --box-bg: #f2f5fa;
+    --border: #8a94a6;
+    --link: #0b4fc2;
+    --button-bg: #0b3d91;
+    --button-text: #ffffff;
+    --focus: #d35400;
+}
+
+/* Question 3: Readable typography with a clear font, comfortable size, and line spacing. */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+/* Question 1 and 7: Header and navigation styling. */
+header {
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+/* Question 3: Navigation links have white text on dark blue for strong contrast. */
+nav a {
+    color: var(--header-text);
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 2px;
+}
+
+/* Question 3: Skip link is hidden off screen until a keyboard user tabs to it. */
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: 0;
+    background: #ffffff;
+    color: #000000;
+    padding: 10px;
+}
+
+.skip-link:focus {
+    left: 0;
+}
+
+/* Question 7: Main content uses a responsive width so it fits desktop and mobile. */
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+/* Question 3: Links are underlined and a different color so they are easy to see. */
+a {
+    color: var(--link);
+}
+
+/* Question 2: Image and video scale down on small screens. */
+img,
+video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Question 3 and 7: Visible focus indicator for all links, inputs, buttons, selects, and textareas. */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus,
+video:focus {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+}
+
+/* Question 7: Form styling with spacing, borders, padding, and alignment. */
+form {
+    background-color: var(--box-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 600px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Question 7: Inputs take the full width of the form, which makes them responsive. */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-size: 1rem;
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
+
+fieldset {
+    margin-top: 15px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+}
+
+/* Question 7: Radio buttons and their labels sit side by side. */
+fieldset label {
+    display: inline;
+    font-weight: normal;
+    margin-right: 15px;
+}
+
+.checkbox-row {
+    margin-top: 15px;
+}
+
+.checkbox-row label {
+    display: inline;
+    font-weight: normal;
+}
+
+/* Question 7: Button styling with padding and a visible color. */
+button {
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    border-radius: 4px;
+    padding: 12px 20px;
+    margin-top: 15px;
+    margin-right: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Question 5: Marks fields red only after the visitor has typed something invalid. */
+input:invalid:not(:placeholder-shown):not(:focus) {
+    border-color: #c0392b;
+}
+
+/* Question 9: Styling for the message shown after the form is submitted. */
+#confirmation {
+    margin-top: 15px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #155724;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #721c24;
+}
+
+/* Question 6: Table styling. The wrapper scrolls sideways on small screens. */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 500px;
+}
+
+caption {
+    font-weight: bold;
+    padding: 10px;
+    text-align: left;
+}
+
+th,
+td {
+    border: 1px solid var(--border);
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--header-bg);
+    color: var(--header-text);
+}
+
+footer {
+    background-color: var(--header-bg);
+    color: var(--header-text);
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile-first: phone styles are the default; wider screens are enhanced. */
+body { font-size: 1rem; }
+nav a { display: block; }
+button { width: 100%; margin-right: 0; }
+video { max-height: 640px; object-fit: contain; }
+.back-link { color: var(--header-text); display: inline-block; padding: 10px; }
+
+@media (min-width: 601px) {
+    body { font-size: 1.1rem; }
+    nav a { display: inline-block; }
+    button { width: auto; margin-right: 10px; }
+}
+
+/* Question 10: Automatic Dark Mode */
+/* Adapts page colors to the visitor's system preference by changing the color variables. */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #121212;
+        --text: #e6e6e6;
+        --header-bg: #1f3b73;
+        --header-text: #ffffff;
+        --box-bg: #1e1e1e;
+        --border: #6b7280;
+        --link: #8ab4ff;
+        --button-bg: #4d8bff;
+        --button-text: #000000;
+        --focus: #ffb74d;
+    }
+
+    /* Inputs stay readable with dark backgrounds and light text. */
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="number"],
+    input[type="date"],
+    select,
+    textarea {
+        background-color: #2a2a2a;
+        color: #e6e6e6;
+    }
+
+    .success {
+        background-color: #1e4620;
+        color: #d4f5d6;
+        border-color: #d4f5d6;
+    }
+
+    .error {
+        background-color: #5a1c22;
+        color: #ffd6da;
+        border-color: #ffd6da;
+    }
+}
