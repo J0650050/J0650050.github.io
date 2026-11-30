@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jorge Rodriguez | Information Technology Portfolio</title>
+  <meta name="description" content="Portfolio of Jorge Rodriguez, an Information Technology student at Florida International University with IT internship, help desk, and hackathon leadership experience.">
+  <link rel="icon" href="images/favicon.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#home">Jorge Rodriguez</a>
+      <button type="button" id="menu-button" class="menu-button" aria-expanded="false" aria-controls="primary-nav">
+        <span aria-hidden="true">&#9776;</span> Menu
+      </button>
+      <button type="button" id="theme-toggle" class="theme-toggle">Dark theme: Off</button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section id="home" class="hero" aria-labelledby="home-title">
+      <div class="container hero-layout">
+        <div>
+          <p class="eyebrow">Information Technology student in Miami</p>
+          <h1 id="home-title">Hi, I'm Jorge. I solve tech problems and I love cars.</h1>
+          <p class="lead">I study Information Technology at Florida International University. My experience includes IT internships, help desk work, and co-founding a student hackathon.</p>
+          <p class="actions">
+            <a class="button" href="#projects">View my projects</a>
+            <a class="button button-outline" href="#contact">Contact me</a>
+          </p>
+        </div>
+        <img src="images/hero-640.jpg" srcset="images/hero-640.jpg 640w, images/hero-1200.jpg 1200w" sizes="(min-width: 1100px) 540px, 92vw" width="640" height="427" fetchpriority="high" alt="A row of classic cars displayed in a bright showroom">
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title">About Me</h2>
+        <div class="card-grid">
+          <article class="card">
+            <h3>My story</h3>
+            <p>I was born in Cuba and moved to Florida when I was 8 years old. My interest in cars started as a child, working with my dad and seeing how well he took care of his car. I also enjoy video games and movies.</p>
+          </article>
+          <article class="card">
+            <h3>Education</h3>
+            <p><strong>Florida International University</strong><br>B.S. in Information Technology, 2026&ndash;2028</p>
+            <p><strong>Miami Dade College, Honors</strong><br>A.A. in Information Systems, 2024&ndash;2026</p>
+          </article>
+          <article class="card">
+            <h3>My goal</h3>
+            <p>I want to keep expanding my knowledge of information technology, both as a career and as a hobby.</p>
+            <p><strong>Languages:</strong> Spanish (native) and English (fluent)</p>
+          </article>
+        </div>
+
+        <h3>Experience</h3>
+        <ul class="timeline">
+          <li><strong>Co-Director and Co-Founder</strong>, Shark-Byte, MDC's signature hackathon (2025&ndash;present). Team management, sponsorship acquisition, logistics, and planning.</li>
+          <li><strong>IT Intern</strong>, MDC IT Operations (February&ndash;May 2025). Help desk, troubleshooting, network solutions, Kaseya and Avaya, and daily IT operations.</li>
+          <li><strong>IT Intern</strong>, Raytheon Technologies (June&ndash;August 2022). Project management, team leadership, logistics, and network solutions.</li>
+          <li><strong>Intern</strong>, Hear4U Audiology (June&ndash;August 2021 and June&ndash;August 2023). Customer service, team leadership, logistics, and help desk.</li>
+          <li><strong>Volunteer</strong>, Miami Book Fair (November 17&ndash;24, 2024). Customer service, team leadership, logistics, and help desk.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt" aria-labelledby="skills-title">
+      <div class="container">
+        <h2 id="skills-title">Skills</h2>
+        <table class="skills-table">
+          <caption>My skills and where I have used them</caption>
+          <thead>
+            <tr><th scope="col">Area</th><th scope="col">Skills</th><th scope="col">Where I used them</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">IT support</th><td data-label="Skills">Help desk, computer troubleshooting, Kaseya, Avaya</td><td data-label="Used at">MDC IT Operations; help desk also at Hear4U Audiology and Miami Book Fair</td></tr>
+            <tr><th scope="row">Networking</th><td data-label="Skills">Network solutions</td><td data-label="Used at">MDC IT Operations, Raytheon Technologies</td></tr>
+            <tr><th scope="row">Leadership</th><td data-label="Skills">Team leadership, project management, planning, logistics</td><td data-label="Used at">Shark-Byte, Raytheon Technologies, Hear4U Audiology, Miami Book Fair</td></tr>
+            <tr><th scope="row">People</th><td data-label="Skills">Customer service, sponsorship acquisition</td><td data-label="Used at">Hear4U Audiology, Miami Book Fair, Shark-Byte</td></tr>
+            <tr><th scope="row">Web design</th><td data-label="Skills">HTML, CSS, JavaScript</td><td data-label="Used at">The projects on this site</td></tr>
+          </tbody>
+        </table>
+
+        <h3>Certifications and training</h3>
+        <ul class="badges">
+          <li>IT Essentials: PC Hardware and Software</li>
+          <li>CompTIA IT Fundamentals (ITF+)</li>
+          <li>Windows Operating System Fundamentals</li>
+          <li>CCNAv7: Introduction to Networks</li>
+          <li>Information Technology Specialist</li>
+          <li>OSHA General Industry course</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">Projects</h2>
+        <p>My web design work, from my first car page to this portfolio.</p>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter" data-filter="All" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="JavaScript" aria-pressed="false">JavaScript</button>
+        </div>
+        <p id="project-status" role="status"></p>
+        <div id="project-gallery" class="card-grid"></div>
+        <noscript><p>Turn on JavaScript to see the gallery, or open my <a href="projects/first-car-site/index.html">first car website</a> and <a href="projects/car-garage/index.html">Car Garage project</a>.</p></noscript>
+        <button type="button" id="data-button" class="button button-outline" aria-expanded="false" aria-controls="data-panel">Show project data (JSON)</button>
+        <div id="data-panel" hidden>
+          <p id="data-summary"></p>
+          <pre id="data-output" tabindex="0" role="region" aria-label="Project data in JSON format"></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt" aria-labelledby="contact-title">
+      <div class="container narrow">
+        <h2 id="contact-title">Contact</h2>
+        <p>This is a class demonstration. The form checks your entries, but it does not send or save them. All fields are required unless marked optional.</p>
+        <form id="contact-form" action="#contact">
+          <div class="field">
+            <label for="name">Name (2&ndash;50 characters)</label>
+            <input type="text" id="name" autocomplete="name" required minlength="2" maxlength="50" pattern="[A-Za-zÀ-ÿ' .\-]+" aria-describedby="name-error">
+            <p class="error-text" id="name-error"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" autocomplete="email" required maxlength="100" aria-describedby="email-error">
+            <p class="error-text" id="email-error"></p>
+          </div>
+          <div class="field">
+            <label for="topic">Topic</label>
+            <select id="topic" required aria-describedby="topic-error">
+              <option value="">Choose a topic</option>
+              <option>Job or internship</option>
+              <option>Project question</option>
+              <option>Cars</option>
+            </select>
+            <p class="error-text" id="topic-error"></p>
+          </div>
+          <fieldset class="field" aria-describedby="reply-error">
+            <legend>When should I reply?</legend>
+            <label class="choice"><input type="radio" name="reply" id="reply" value="soon" required> As soon as possible</label>
+            <label class="choice"><input type="radio" name="reply" value="later"> No rush</label>
+            <p class="error-text" id="reply-error"></p>
+          </fieldset>
+          <div class="field">
+            <label for="date">Preferred follow-up date (optional)</label>
+            <input type="date" id="date" aria-describedby="date-error">
+            <p class="error-text" id="date-error"></p>
+          </div>
+          <div class="field">
+            <label for="message">Message (10&ndash;500 characters)</label>
+            <textarea id="message" rows="5" required minlength="10" maxlength="500" aria-describedby="message-count message-error"></textarea>
+            <p id="message-count">0 of 500 characters</p>
+            <p class="error-text" id="message-error"></p>
+          </div>
+          <div class="field">
+            <label class="choice"><input type="checkbox" id="consent" required aria-describedby="consent-error"> I understand this demo does not send my message</label>
+            <p class="error-text" id="consent-error"></p>
+          </div>
+          <button type="submit" class="button">Check my message</button>
+          <button type="reset" class="button button-outline">Clear form</button>
+        </form>
+        <p id="form-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Jorge Rodriguez. Student portfolio for COP 3835.</p>
+      <p><a href="#home">Back to the top</a></p>
+    </div>
+  </footer>
+</body>
+</html>
