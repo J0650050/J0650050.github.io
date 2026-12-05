@@ -1,0 +1,97 @@
+body {
+    background-image: linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.72)), url("../../images/carroom-bg.jpg");
+    background-color: #111;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-wrap: anywhere;
+    background-size: cover;
+    background-position: center;
+    color: #e4eef7;
+
+}
+/* The body element has a background image of a car room, which is set to cover the entire viewport and is centered. The text color is set to a light blue shade. */
+.intro {
+    font-size: 20px;
+    color: #e2ecf5;
+    padding: 20px;
+    background-color: #691f0454;
+}
+/* The intro class is used to style the introductory section of the website. It has a font size of 20px, a light blue text color, padding of 20px, and a semi-transparent dark red background color. */
+#main-header {
+    background-color:#a9bcf5;
+    padding: 0 12px;
+    color: black;
+}
+/* The main header has a background color of a semi-transparent blue shade and the text color is set to black. It controls the main header and background of it */
+.cars-section {
+    font-size: 20px;
+}
+/* The cars-section class is used to style the section that lists some of the user's favorite cars. It has a font size of 20px. */
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: white;
+    list-style-type: none;
+
+}
+/* The list class is used to style the unordered list of favorite cars. It uses flexbox to display the list items in a row, wraps them to the next line if necessary, and adds a gap of 20px between them. The text color is set to white and the list style type is set to none (no bullets). */
+.cars {
+    padding: 10px;
+    background-color: #d5d9d2;
+    box-shadow: 0 8px 20px #858C81;
+    border-radius: 5px;
+    text-align: center;
+    margin: 10px;
+    font-size: 30px;
+    color: #021550;
+}
+/* The cars class is used to style each individual car item in the list. It has padding of 10px, a background color of a grayish shade, a box shadow for depth, rounded corners with a border radius of 5px, centered text alignment, a margin of 10px, a font size of 30px, and a dark blue text color. */
+.insta-button {
+    background-color: #8C2703;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+/* The insta-button class is used to style a button that links to the user's Instagram page. It has a background color of a dark red shade, black text color, padding of 10px 20px, no border, rounded corners with a border radius of 5px, a pointer cursor on hover, and a font size of 16px. */
+.About-home {
+    background-color: #8ea6f0;
+    color: #000000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+/* The About-home class is used to style a button that links to a website about the user's home town. It has a background color of a blue shade, black text color, padding of 10px 20px, no border, rounded corners with a border radius of 5px, a pointer cursor on hover, and a font size of 16px. */
+.back-up {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #b9c0b4;
+    color: #000000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+/* The back-up class is used to style a button that takes the user back to the top of the page. It has a background color of a grayish shade, black text color, padding of 10px 20px, no border, rounded corners with a border radius of 5px, a pointer cursor on hover, and a font size of 16px. */
+button:hover {
+    background-color: #d1f54e;
+    color: #070000;
+}
+
+button:active {
+    background-color: #0fb90a;
+    color: #000000;
+}
+/* when the mouse is over the button, the background color will change to a light yellow and the text color will change to black. when the button is being clicked, the background color will change to a dark green and the text color will change to black. */
+/* Small updates made for the portfolio demo */
+a { color: #9fd0ff; }
+#services-section a { display: inline-block; padding: 10px 0; }
+nav a { display: inline-block; padding: 12px 8px; }
+.back-up { color: #000000; }
+a:focus-visible, button:focus-visible { outline: 3px solid #ffd43b; outline-offset: 2px; }
+.list { padding: 0; }
