@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- specifies the language of the website -->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My First Car Website | Project Demo</title>
+        <meta name="description" content="My first website, about how my interest in cars started and some notable cars.">
+        <!-- this name the website -->
+        <link rel="icon" href="../../images/favicon.jpg">
+        <link rel="stylesheet" href="style.css">
+        <!-- here i am linking the css file to the html file -->
+    </head>
+    <body>
+        <p><a href="../../index.html#projects">Back to portfolio</a></p>
+        <header id="beginning">
+            <!-- navigation bar of the website -->
+            <nav aria-label="Demo navigation" style="text-align: center">
+                <a href="#home-section">Home</a> |
+                <a href="#about-section">About</a> |
+                <a href="#services-section">Services</a> |
+                <a href="#contact-section">Contact</a>
+            </nav>
+        </header>
+        <main class="hero">
+            <!-- first heading of the website -->
+            <div id="main-header"><h1>Welcome to my Website</h1></div>
+
+            <section id="home-section">
+                <!-- this is the home section of the website -->
+                <div class="intro">
+                    <h2>This page is about my interest in cars</h2>
+                    <!-- first paragraph: how my interest in cars started -->
+                    <p>My interest in cars started when I was a child. I constantly worked with my dad and noticed how often he would take care of his car. This developed my love for them!</p>
+                    <p>As I grew older, I became more interested in the mechanics and design of cars. I started to learn about different car models, their performance, and what they could become!</p>
+                </div>
+            </section>
+
+            <div class="cars-section">
+                <h2>Some notable cars are:</h2>
+            </div>
+            <!-- unordered list of some of my favorite cars. The class is used to style multiple elements -->
+            <ul class="list">
+                <li class="cars">Nissan GTR R32</li>
+                <li class="cars">Mazda RX-7 FD</li>
+                <li class="cars">Porsche 911 RWB</li>
+            </ul>
+
+            <section id="services-section">
+                <!-- the services link points here -->
+                <h2>A cool way to connect with cars is here:</h2>
+                <a href="https://www.carsandcoffeemiami.com/" target="_blank" rel="noopener">Cars and Coffee Miami (opens in a new tab)</a><br>
+                <a href="https://www.youtube.com/@bigtimebigtimebigtime">More about cars on YouTube</a><br>
+                <!-- button that takes the user to a page with more cars -->
+                <button type="button" class="insta-button" onclick="window.location.href='https://www.instagram.com/josephs.jpegs/'">See more cars on Instagram</button>
+            </section>
+
+            <section id="about-section">
+                <h2>More about me</h2>
+                <p>I am a student at Florida International University and I am currently studying Information Technology.<br>
+                    I was born in Cuba and moved to Florida when I was just 8 years old.<br>
+                    I have a passion for cars and I hope to one day own one of the cars shown here.<br>
+                    I also enjoy playing video games and watching movies in my free time.</p>
+                <button type="button" class="About-home" onclick="window.location.href='https://kids.kiddle.co/Santa_Cruz_del_Norte'">Learn more about my home town</button>
+            </section>
+
+            <section id="contact-section">
+                <h2>Contact Me</h2>
+                <p>This early version listed a placeholder email address. Please use the contact form on my portfolio.</p>
+                <p><a href="../../index.html#contact">Go to the portfolio contact form</a></p>
+                <!-- link that takes the user back to the top of the page -->
+                <a href="#beginning" class="back-up">Go Back Up</a>
+            </section>
+        </main>
+    </body>
+</html>
